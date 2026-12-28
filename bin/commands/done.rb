@@ -182,7 +182,7 @@ command %i[done did] do |c|
     elsif !args.empty?
       d, title, new_note = @wwid.format_input([args.join(' '), note.strip_lines.join("\n")].join("\n"))
       date = d.nil? ? date : d
-      new_note.add(options[:note])
+      # new_note.add(options[:note])
       title.chomp!
       section = 'Archive' if options[:archive]
 
