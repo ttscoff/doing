@@ -1,3 +1,11 @@
+### 2.1.126
+
+2026-12-28 08:07
+
+#### FIXED
+
+- Double note when using `done` with a task argument
+
 ### 2.1.124
 
 2026-05-12 03:15
